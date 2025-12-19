@@ -1,0 +1,13 @@
+server:
+  port: 8761
+
+spring:
+  application:
+    name: discovery-service
+
+eureka:
+  client:
+    register-with-eureka: false # I am the server, I don't register with myself
+    fetch-registry: false
+  server:
+    wait-time-in-ms-when-sync-empty: 0

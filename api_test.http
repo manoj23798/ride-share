@@ -1,0 +1,39 @@
+### 1. Register via Gateway (Port 8080)
+POST http://localhost:8080/auth/register
+Content-Type: application/json
+
+{
+  "name": "Alex",
+  "email": "alex@gmail.com",
+  "password": "password123",
+  "role": "RIDER"
+}
+
+### 2. Register DIRECTLY to Identity Service (Port 8081) - DEBUGGING
+POST http://localhost:8081/auth/register
+Content-Type: application/json
+
+{
+  "name": "TestDirect",
+  "email": "testdirect@gmail.com",
+  "password": "password123",
+  "role": "RIDER"
+}
+
+### 3. Login (Get Token)
+POST http://localhost:8080/auth/token
+Content-Type: application/json
+
+{
+  "email": "alex@gmail.com",
+  "password": "password123"
+}
+
+### 4. Direct Login (Port 8081) - DEBUGGING
+POST http://localhost:8081/auth/token
+Content-Type: application/json
+
+{
+  "email": "testdirect@gmail.com",
+  "password": "password123"
+}
